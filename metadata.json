@@ -1,0 +1,6 @@
+{
+  "name": "Colloquium",
+  "description": "An editorial research archive and community inquiry commons for curious readers and independent scholars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
